@@ -19,10 +19,14 @@ const estilo = StyleSheet.create({
   titulo: {
     color: '#ff0000',
     fontSize: 30,
+    fontWeight: 'bold', 
+    marginBottom: 20
   },
   contenedor: {
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
+    backgroundColor: '#f5f5f5'
   },
 });
+

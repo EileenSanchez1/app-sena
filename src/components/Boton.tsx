@@ -8,18 +8,21 @@ type BotonProps = {
 export default function Boton({ texto, onPress }: BotonProps) {
   return (
     <TouchableOpacity style={styles.boton} onPress={onPress}>
-      <Text>{texto}</Text>
+      <Text style={styles.textoBoton}>{texto}</Text>
     </TouchableOpacity>
   );
 }
 
 const styles = StyleSheet.create({
   boton: {
-    backgroundColor: '#50adc9',
-    borderRadius: 6,
-    paddingVertical: 10,
-    paddingHorizontal: 20,
-    alignItems: 'center',
-    justifyContent: 'center',
+    backgroundColor: '#2e7d32',
+    paddingHorizontal: 15,
+    paddingVertical: 8,
+    borderRadius: 5,
+  },
+  textoBoton: {
+    color: '#fff',
+    fontSize: 18,
+    fontWeight: 'bold',
   },
 });

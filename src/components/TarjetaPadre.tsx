@@ -28,20 +28,33 @@ export default function TarjetaPadre() {
 
 const styles = StyleSheet.create({
   contenedor: {
-    flex: 1,
-    backgroundColor: '#a0c0dc',
-    borderRadius: 6,
-    alignItems: 'center',
-    justifyContent: 'center',
+    backgroundColor: '#fff', 
+    padding: 20, 
+    borderRadius: 10, 
+    width: '100%', 
+    alignItems: 'center', 
+    shadowColor: '#000', 
+    shadowOpacity: 0.1, 
+    elevation: 3 
   },
-  valores: {
-    color: '#7ce0ff',
-    fontSize: 20,
+  titulo: { 
+    fontSize: 18, 
+    fontWeight: '600', 
+    marginBottom: 5 
   },
-  titulo: {
-    color: '#50adc9',
-    fontSize: 20,
+  valores: { 
+    fontSize: 16, 
+    color: '#666', 
+    marginBottom: 15 
   },
-  controles: { flexDirection: 'row', alignItems: 'center', gap: 15 },
-  cantidadTexto: { fontSize: 18, fontWeight: 'bold', marginHorizontal: 10 },
+  controles: { 
+    flexDirection: 'row', 
+    alignItems: 'center', 
+    gap: 15, 
+    marginBottom: 15 
+  },
+  cantidadTexto: { 
+    fontSize: 18, 
+    fontWeight: 'bold', 
+    marginHorizontal: 10 },
 });
