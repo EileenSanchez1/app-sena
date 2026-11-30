@@ -1,6 +1,8 @@
 import Boton from '@/components/Boton';
+import { ThemedText } from '@/components/ThemedText';
+import { ThemedView } from '@/components/ThemedView';
 import { useState } from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet } from 'react-native';
 
 const PRECIO_UNITARIO = 18000;
 
@@ -9,52 +11,48 @@ export default function TarjetaPadre() {
 
   const aumentar = () => setCantidad(cantidad + 1);
   const disminuir = () => {
-  if (cantidad > 0) setCantidad(cantidad - 1);
-};
+    if (cantidad > 0) setCantidad(cantidad - 1);
+  };
 
   return (
-    <View style={styles.contenedor}>
-      <Text style={styles.titulo}>Hamburguesa sencilla</Text>
-      <Text style={styles.valores}>Valor unitario: $ {PRECIO_UNITARIO} COP</Text>
-      <View style={styles.controles}>
+    <ThemedView style={styles.contenedor}>
+      <ThemedText type="subtitle" style={styles.titulo}>Hamburguesa sencilla</ThemedText>
+      <ThemedText style={styles.valores}>Valor unitario: $ {PRECIO_UNITARIO} COP</ThemedText>
+      <ThemedView style={styles.controles}>
         <Boton texto="-" onPress={disminuir} />
-        <Text style={styles.cantidadTexto}>{cantidad}</Text>
+        <ThemedText style={styles.cantidadTexto}>{cantidad}</ThemedText>
         <Boton texto="+" onPress={aumentar} />
-      </View>
-      <Text style={styles.valores}>Valor total: $ {cantidad * PRECIO_UNITARIO} COP</Text>
-    </View>
+      </ThemedView>
+      <ThemedText style={styles.valores}>Valor total: $ {cantidad * PRECIO_UNITARIO} COP</ThemedText>
+    </ThemedView>
   );
 }
 
 const styles = StyleSheet.create({
-  contenedor: {
-    backgroundColor: '#fff', 
+  contenedor: { 
     padding: 20, 
     borderRadius: 10, 
     width: '100%', 
     alignItems: 'center', 
-    shadowColor: '#000', 
-    shadowOpacity: 0.1, 
-    elevation: 3 
+    borderWidth: 1, 
+    borderColor: '#ccc' 
   },
   titulo: { 
-    fontSize: 18, 
-    fontWeight: '600', 
     marginBottom: 5 
   },
   valores: { 
     fontSize: 16, 
-    color: '#666', 
-    marginBottom: 15 
+    opacity: 0.7, 
+    marginVertical: 10 
   },
   controles: { 
-    flexDirection: 'row', 
+    lexDirection: 'row',
     alignItems: 'center', 
     gap: 15, 
-    marginBottom: 15 
+    backgroundColor: 'transparent' 
   },
   cantidadTexto: { 
     fontSize: 18, 
-    fontWeight: 'bold', 
-    marginHorizontal: 10 },
+    marginHorizontal: 10 
+  },
 });
