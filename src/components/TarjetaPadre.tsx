@@ -9,11 +9,10 @@ export default function TarjetaPadre() {
   const disminuir = () => setCantidad(cantidad - 1);
 
   return (
-    <View style={styles.contenedor}>
-      <Text style={styles.titulo}>Nombre producto</Text>
-      <Text style={styles.valores}>Valor unitario</Text>
-      <Boton texto="Aumentar" onPress={() => {}} />
-      <Text style={styles.valores}>Valor total</Text>
+     <View style={styles.controles}>
+     <Boton texto="-" onPress={disminuir} />
+     <Text style={styles.cantidadTexto}>{cantidad}</Text>
+     <Boton texto="+" onPress={aumentar} />
     </View>
   );
 }
@@ -34,4 +33,6 @@ const styles = StyleSheet.create({
     color: '#50adc9',
     fontSize: 20,
   },
+  controles: { flexDirection: 'row', alignItems: 'center', gap: 15 },
+  cantidadTexto: { fontSize: 18, fontWeight: 'bold', marginHorizontal: 10 },
 });
