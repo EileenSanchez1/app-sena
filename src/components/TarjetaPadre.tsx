@@ -24,9 +24,17 @@ export default function TarjetaPadre() {
         <Boton texto="+" onPress={aumentar} />
       </ThemedView>
       <ThemedText style={styles.valores}>Valor total: $ {cantidad * PRECIO_UNITARIO} COP</ThemedText>
+
+      {/* Resumen del pedido */}
+      <ThemedView style={styles.resumenCard}>
+        <ThemedText type="defaultSemiBold">Resumen del Pedido</ThemedText>
+        <ThemedText>Cantidad total: {cantidad}</ThemedText>
+        <ThemedText>Total a pagar: $ {cantidad * PRECIO_UNITARIO} COP</ThemedText>
+      </ThemedView>
     </ThemedView>
   );
 }
+
 
 const styles = StyleSheet.create({
   contenedor: { 
