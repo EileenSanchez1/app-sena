@@ -8,7 +8,9 @@ export default function TarjetaPadre() {
   const [cantidad, setCantidad] = useState(0);
 
   const aumentar = () => setCantidad(cantidad + 1);
-  const disminuir = () => setCantidad(cantidad - 1);
+  const disminuir = () => {
+  if (cantidad > 0) setCantidad(cantidad - 1);
+};
 
   return (
     <View style={styles.contenedor}>
