@@ -1,6 +1,6 @@
 import Boton from '@/components/Boton';
-import { ThemedText } from '@/components/ThemedText';
-import { ThemedView } from '@/components/ThemedView';
+import { ThemedText } from '@/components/themed-text';
+import { ThemedView } from '@/components/themed-view';
 import { useState } from 'react';
 import { StyleSheet } from 'react-native';
 
@@ -27,7 +27,7 @@ export default function TarjetaPadre() {
 
       {/* Resumen del pedido */}
       <ThemedView style={styles.resumenCard}>
-        <ThemedText type="defaultSemiBold">Resumen del Pedido</ThemedText>
+        <ThemedText style={{ fontWeight: '600' }}>Resumen del Pedido</ThemedText>
         <ThemedText>Cantidad total: {cantidad}</ThemedText>
         <ThemedText>Total a pagar: $ {cantidad * PRECIO_UNITARIO} COP</ThemedText>
       </ThemedView>
@@ -35,32 +35,40 @@ export default function TarjetaPadre() {
   );
 }
 
-
 const styles = StyleSheet.create({
-  contenedor: { 
-    padding: 20, 
-    borderRadius: 10, 
-    width: '100%', 
-    alignItems: 'center', 
-    borderWidth: 1, 
-    borderColor: '#ccc' 
+  contenedor: {
+    padding: 20,
+    borderRadius: 10,
+    width: '100%',
+    alignItems: 'center',
+    borderWidth: 1,
+    borderColor: '#ccc',
   },
-  titulo: { 
-    marginBottom: 5 
+  titulo: {
+    marginBottom: 5,
   },
-  valores: { 
-    fontSize: 16, 
-    opacity: 0.7, 
-    marginVertical: 10 
+  valores: {
+    fontSize: 16,
+    opacity: 0.7,
+    marginVertical: 10,
   },
-  controles: { 
-    lexDirection: 'row',
-    alignItems: 'center', 
-    gap: 15, 
-    backgroundColor: 'transparent' 
+  controles: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 15,
+    backgroundColor: 'transparent',
   },
-  cantidadTexto: { 
-    fontSize: 18, 
-    marginHorizontal: 10 
+  cantidadTexto: {
+    fontSize: 18,
+    marginHorizontal: 10,
+  },
+  resumenCard: {
+    marginTop: 20,
+    padding: 15,
+    borderRadius: 8,
+    width: '100%',
+    borderStyle: 'dashed',
+    borderWidth: 1,
+    borderColor: '#2e7d32',
   },
 });

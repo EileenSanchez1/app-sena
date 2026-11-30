@@ -1,6 +1,6 @@
 import TarjetaPadre from '@/components/TarjetaPadre';
-import { ThemedText } from '@/components/ThemedText';
-import { ThemedView } from '@/components/ThemedView';
+import { ThemedText } from '@/components/themed-text';
+import { ThemedView } from '@/components/themed-view';
 import { StyleSheet } from 'react-native';
 
 const Inicio = () => {
@@ -18,14 +18,14 @@ const Inicio = () => {
 export default Inicio;
 
 const estilo = StyleSheet.create({
-  titulo: { 
-    marginBottom: 20, 
-    textAlign: 'center' 
+  titulo: {
+    marginBottom: 20,
+    textAlign: 'center',
   },
-  contenedor: { 
-    flex: 1, 
-    alignItems: 'center', 
-    justifyContent: 'center', 
-    padding: 20 
+  contenedor: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+    padding: 20,
   },
 });
