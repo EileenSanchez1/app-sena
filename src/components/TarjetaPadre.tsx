@@ -2,6 +2,8 @@ import Boton from '@/components/Boton';
 import { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
+const PRECIO_UNITARIO = 18000;
+
 export default function TarjetaPadre() {
   const [cantidad, setCantidad] = useState(0);
 
@@ -9,10 +11,15 @@ export default function TarjetaPadre() {
   const disminuir = () => setCantidad(cantidad - 1);
 
   return (
-     <View style={styles.controles}>
-     <Boton texto="-" onPress={disminuir} />
-     <Text style={styles.cantidadTexto}>{cantidad}</Text>
-     <Boton texto="+" onPress={aumentar} />
+    <View style={styles.contenedor}>
+      <Text style={styles.titulo}>Hamburguesa sencilla</Text>
+      <Text style={styles.valores}>Valor unitario: $ {PRECIO_UNITARIO} COP</Text>
+      <View style={styles.controles}>
+        <Boton texto="-" onPress={disminuir} />
+        <Text style={styles.cantidadTexto}>{cantidad}</Text>
+        <Boton texto="+" onPress={aumentar} />
+      </View>
+      <Text style={styles.valores}>Valor total: $ {cantidad * PRECIO_UNITARIO} COP</Text>
     </View>
   );
 }
