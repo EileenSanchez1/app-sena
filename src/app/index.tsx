@@ -1,12 +1,19 @@
-import { View, Text, StyleSheet } from 'react-native';
+import TarjetaPadre from '@/components/TarjetaPadre';
+import { StyleSheet, Text, View } from 'react-native';
 
-const inicio = () => {
+const Inicio = () => {
   return (
     <View style={estilo.contenedor}>
-      <Text style={estilo.titulo}>App Sena</Text>
+      <Text style={estilo.titulo}>
+        App Sena
+      </Text>
+      {/* usar mi componente */}
+      <TarjetaPadre />
     </View>
   );
 };
+
+export default Inicio;
 
 const estilo = StyleSheet.create({
   titulo: {
@@ -19,5 +26,3 @@ const estilo = StyleSheet.create({
     alignItems: 'center',
   },
 });
-
-export default inicio;
