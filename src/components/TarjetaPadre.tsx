@@ -1,7 +1,13 @@
 import Boton from '@/components/Boton';
+import { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
 export default function TarjetaPadre() {
+  const [cantidad, setCantidad] = useState(0);
+
+  const aumentar = () => setCantidad(cantidad + 1);
+  const disminuir = () => setCantidad(cantidad - 1);
+
   return (
     <View style={styles.contenedor}>
       <Text style={styles.titulo}>Nombre producto</Text>
