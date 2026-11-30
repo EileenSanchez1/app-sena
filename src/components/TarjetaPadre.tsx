@@ -6,7 +6,7 @@ export default function TarjetaPadre() {
     <View style={styles.contenedor}>
       <Text style={styles.titulo}>Nombre producto</Text>
       <Text style={styles.valores}>Valor unitario</Text>
-      <Boton />
+      <Boton texto="Aumentar" onPress={() => {}} />
       <Text style={styles.valores}>Valor total</Text>
     </View>
   );
